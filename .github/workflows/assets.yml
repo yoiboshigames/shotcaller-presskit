@@ -1,0 +1,13 @@
+# Creates the release that holds the large files (videos and the ZIP).
+name: assets
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh release create assets --title Downloads --notes "Press kit downloads"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}

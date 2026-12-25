@@ -1,0 +1,59 @@
+Shotcaller: MOBA Manager — Credits
+
+TRAILER MUSIC
+'Vanguard' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+
+The track is used in a shortened edit.
+
+MUSIC IN THE GAME
+Music in Shotcaller: MOBA Manager
+Chemical X, Dance, Electrorchestra by Alexander Nakarada (https://www.creatorchords.com)
+Victory Music Cue by Joshua Empyre (https://freesound.org/people/joshuaempyre/sounds/404025/)
+Hyperion, Monomyth – The Encounter, Omega, Simulacra, Vanguard by Scott Buckley (https://www.scottbuckley.com.au)
+Dies Irae by jarl_fenrir (https://freesound.org/people/jarl_fenrir/sounds/572335/)
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+The tracks are trimmed, faded and loudness-adjusted. All other sounds are CC0 (public domain) or made for the game.
+
+ICONS (CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/)
+From game-icons.net. Backgrounds removed, recolored, and turned into the 3D statues, crests and key art.
+
+- Carl Olsen: flame
+- Caro Asercion: boar, capybara, deer, dumpling, fox, sloth
+- Cathelineau: swordwoman
+- DarkZaitzev: hooded-assassin
+- Delapouite: alarm-clock, banana, bandit, bear-head, beaver, biceps, bread-slice, button-finger, cactus, cactus-pot, calendar, cape, castle, centaur, chat-bubble, chili-pepper, cobra, discobolus, djinn, dolphin, elephant-head, exit-door, fairy, falcon-moon, fast-noodles, film-strip, fried-eggs, gauntlet, goblin-head, gorilla, hamburger, horse-head, house, jelly, lighthouse, mammoth, mermaid, mighty-horn, night-sleep, noodles, notebook, oak-leaf, onigori, panda, pay-money, penguin, person, pickle, pirate-captain, pizza-slice, plastic-duck, plug, podium, potato, power-ring, pylon, receive-money, rock-golem, samurai-helmet, sandwich, seagull, shaking-hands, shambling-mound, silenced, socks, stone-wheel, sun-spear, three-friends, tiger-head, tired-eye, toaster, totem, trophy-cup, two-coins, upgrade, vampire-cape, walking-turret, wallet, warhammer, weight-lifting-up, wifi-router, wizard-face, wolverine-claws, woman-elf-face
+- Lorc: anchor, angel-outfit, anvil, battle-axe, bee, bowman, brain, broadsword, bull-horns, burning-meteor, butterfly, chalice-drops, cheese-wedge, clover, coffee-mug, cog, compass, crab, crossed-axes, crossed-swords, crown, crystal-growth, diamond-hard, dinosaur-rex, domino-mask, dove, eagle-emblem, feather, fox-head, frog, frozen-orb, gem-pendant, ghost, harpy, hourglass, icicles-aura, ifrit, imp, key, lantern-flame, laurels, leather-vest, lightning-trio, lion, lotus, meat, medal, minotaur, moon, mountains, mouse, ninja-mask, octopus, open-book, owl, palm, paw, pocket-bow, raven, robe, rocket, rose, salamander, scorpion, scythe, sea-serpent, semi-closed-eye, shark-jaws, shuriken, snail, snake, spade, spectre, spoon, stag-head, stone-throne, stone-tower, sun, super-mushroom, swap-bag, target-arrows, tribal-mask, trident, turtle, vintage-robot, visored-helm, voodoo-doll, water-splash, wave-crest, werewolf, wolf-head, wolf-howl, wyvern
+- Lucasms: belt
+- Skoll: chess-knight, chess-pawn, mounted-knight
+- Willdabeast: orb-wand, round-shield
+
+FLAGS (MIT)
+flag-icons — https://github.com/lipis/flag-icons
+
+The MIT License (MIT)
+
+Copyright (c) 2013 Panayiotis Lipiridis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+FONTS (SIL Open Font License 1.1 — https://openfontlicense.org/)
+- Barlow Condensed — Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+- Noto Sans JP, KR, SC — Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'

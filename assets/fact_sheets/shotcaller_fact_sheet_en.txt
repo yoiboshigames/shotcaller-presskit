@@ -1,0 +1,96 @@
+Shotcaller: MOBA Manager — Fact sheet
+
+Title: Shotcaller: MOBA Manager
+Genre: Esports management sim
+Platform: PC (Windows)
+Players: Single-player
+Languages: English, Japanese, Korean, Simplified Chinese
+Release: Early Access on Steam, date to be announced
+Price: To be announced
+Developer: Yoiboshi Games (solo developer)
+Publisher: Yoiboshi Games
+Minimum specs: Windows 10 64-bit or newer / Intel i5 9th generation or better (or AMD equivalent) / 4 GB RAM / NVIDIA® GeForce® GTX 1050 Ti (4 GB) / AMD® Radeon™ RX 560 (4 GB)
+Steam: https://store.steampowered.com/app/5864660/
+Press Kit: https://yoiboshigames.github.io/shotcaller-presskit/
+Trailer: https://youtu.be/7ocCwQ-hcBQ
+
+In text, please write the title as "Shotcaller: MOBA Manager". All caps is only for the logo.
+
+================================================================
+Short description
+================================================================
+
+Manage a pro MOBA team to the world title. Every hero has abilities and items, and every match plays out as a real fight on the map. Your players make their own calls, from ganks to teamfight engages. Shape your win condition through the draft and game plan, and win matches that follow no script.
+
+================================================================
+About the game
+================================================================
+
+They play the game. You make them win.
+Lead a pro MOBA team to the top of the world in this esports management sim.
+
+■ Heroes that really fight
+Every hero has their own abilities and ultimate, and builds items as the game goes on.
+
+Matches aren't decided by numbers alone. They play out as real fights on the map, right in front of you.
+
+When to use an ability, and on whom, is your players' call.
+
+■ Your players see, read and decide, just like real pros.
+The enemy jungler shows up on a ward, so your mid backs off before the gank arrives.
+
+The enemy groups up at Dragon, so your team skips the fight and takes a tower in the opposite lane.
+
+They only trust what their team can see. If they misread an enemy hiding in the fog, they can get picked off.
+
+And you didn't call a single one of those plays.
+
+In Shotcaller: MOBA Manager, you manage a pro team in a fictional MOBA. Every player has their own way of thinking and their own preferences, and in matches they act on their own judgment. Ganks, Dragon fights, teamfight engages: none of it follows a script. Read your players, shape your win condition through the draft and game plan, and lead your team to the top of the world.
+
+■ No two matches play out the same
+Players bring more than raw skill. They have preferences and personality. Some force fights, some patiently hold their cooldowns, some are masters at syncing up with teammates. When to gank, when to back off, who to hit with what: those split-second decisions add up to the back-and-forth of a real pro match.
+
+A hesitant step can spark a comeback. One player overextending can bring the whole team down. Watch your players' decisions unfold in a spectator view built like a tournament broadcast.
+
+■ As many ways to win as there are managers
+You don't control the match. Instead, you decide everything before it starts.
+
+Who starts. Which heroes to pick in the draft, and what to ban. Whether to contest early Dragons or bet on late-game teamfights. Whether to group as five and push through, or split 1-3-1 and pull the enemy apart. Whether to siege on a slight lead or wait until you're far ahead. Player personalities, hero compositions and game plans: every combination is its own way to win.
+
+Rival managers have their own signature styles, too. Read their habits as you watch, and turn those habits against them the next time you meet.
+
+■ Every patch shifts the meta
+A new patch lands every split, changing how strong each hero is. Yesterday's best pick falls off, and a hero nobody touched becomes the star. Read the new meta faster than any other team and find your way to win.
+
+■ Run a pro team
+Start with any team in any of the five regions. Chase the world title with a powerhouse, or rise from Division 2 with a team nobody has heard of. Scout and sign players, develop them, hire staff, land sponsors and keep the books balanced. Climb from a small Division 2 studio to the Division 1 arena, on to an open-air international event at dusk, and all the way to the golden stage of Worlds. Build a world-champion team over the years.
+
+■ Key Features
+- Heroes that really fight: every hero has abilities and items, and you watch every fight play out on the map
+- Players who think for themselves: ganks, roams, objective fights and teamfights all come from their own decisions
+- Players with preferences and personality: the same skill level, different ways to attack and to retreat
+- Strategy in every combination: lineups, the draft and your game plan shape the way you win
+- A shifting meta: every patch changes the strongest heroes and playstyles
+- Broadcast-style spectating: minimap, gold lead, kill feed, commentary and highlight replays
+- A career that spans years: 5 regions, promotion and relegation, international events and Worlds
+
+
+================================================================
+Early Access
+================================================================
+
+You can play the main career flow from the start: pick any team in the five regions and work your way up through promotion, the Division 1 playoffs and international events toward the Worlds title.
+We plan to stay in Early Access for about one year. This may change depending on player feedback and development progress.
+
+================================================================
+Usage
+================================================================
+
+All images, videos and text in this press kit are free to use in articles, videos and streams. You're also welcome to stream the game and publish gameplay videos. Monetized or not, there's no need to contact us.
+
+================================================================
+Contact
+================================================================
+
+Need a specific scene, or an image in another size? Have a question? Just ask.
+yoiboshigames@gmail.com
