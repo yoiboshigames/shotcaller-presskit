@@ -14,7 +14,7 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--bar) + 24px); background: var(--night); }
 body { color: var(--plain); font: 400 17px/1.7 "Noto", system-ui, sans-serif; overflow-wrap: anywhere; }
-:lang(ja) body, :lang(ko) body, :lang(zh-Hans) body { font-size: 16px; line-height: 1.85; }
+:lang(ja) body, :lang(ko) body, :lang(zh) body { font-size: 16px; line-height: 1.85; }
 :lang(ko) body { word-break: keep-all; }
 body::before {
   content: ""; position: fixed; inset: 0; z-index: -1;
@@ -35,9 +35,9 @@ h2 {
   -webkit-text-stroke: .023em var(--blue); paint-order: stroke fill;
 }
 /* 漢字・かな・ハングルは線のすき間が狭く、縁を付けると字の中が埋まる */
-:lang(ja) h2, :lang(ko) h2, :lang(zh-Hans) h2 { font: 900 clamp(34px, 4vw, 56px)/1.2 "Noto", sans-serif; -webkit-text-stroke: 0; }
+:lang(ja) h2, :lang(ko) h2, :lang(zh) h2 { font: 900 clamp(34px, 4vw, 56px)/1.2 "Noto", sans-serif; -webkit-text-stroke: 0; }
 h3 { color: var(--fg); font: 700 28px/1.2 "Barlow", "Noto", sans-serif; }
-:lang(ja) h3, :lang(ko) h3, :lang(zh-Hans) h3 { font: 800 20px/1.5 "Noto", sans-serif; }
+:lang(ja) h3, :lang(ko) h3, :lang(zh) h3 { font: 800 20px/1.5 "Noto", sans-serif; }
 small { font-size: .72em; font-weight: 600; opacity: .72; margin-left: .5em; white-space: nowrap; }
 .big { color: var(--fg); font-size: 1.12em; font-weight: 600; line-height: 1.55; }
 .quiet, figcaption, .loops p, .films p { color: var(--dim); font-size: 15px; line-height: 1.6; }
@@ -59,7 +59,7 @@ p, li, dd, figcaption { text-wrap: pretty; }
 
 .plates { display: flex; flex-wrap: wrap; gap: 14px 26px; padding-inline: 10px; }
 .plate { position: relative; display: inline-block; padding: 12px 30px; font: 700 21px/1.2 "Barlow", "Noto", sans-serif; text-decoration: none; }
-:lang(ja) .plate, :lang(ko) .plate, :lang(zh-Hans) .plate { font: 700 16px/1.6 "Noto", sans-serif; }
+:lang(ja) .plate, :lang(ko) .plate, :lang(zh) .plate { font: 700 16px/1.6 "Noto", sans-serif; }
 .plate::before { content: ""; position: absolute; inset: 0; transform: skewX(var(--slant)); border: 1.5px solid var(--fg); transition: background .15s, border-color .15s; }
 .plate span { position: relative; }
 .plate.solid { color: var(--ink); }
@@ -73,7 +73,7 @@ p, li, dd, figcaption { text-wrap: pretty; }
 .hero > picture > img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 24%; }
 .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#04070ea6, #04070e00 16%, #04070e00 48%, #04070e99 74%, #04070ef5 100%); }
 .top { position: absolute; z-index: 1; inset: 0 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 20px max(24px, 2.4vw); }
-.top > p { color: var(--fg); font: 700 24px/1 "Barlow", "Noto", sans-serif; text-transform: uppercase; letter-spacing: .06em; }
+.top > p { flex: none; color: var(--fg); font: 700 24px/1 "Barlow", "Noto", sans-serif; text-transform: uppercase; letter-spacing: .06em; }
 .top nav { display: flex; flex-wrap: wrap; justify-content: end; gap: 6px 22px; font: 600 15px/1.4 system-ui, sans-serif; }
 .top nav a { color: #ffffffb8; text-decoration: none; padding-block: 4px; border-bottom: 2px solid transparent; }
 .top nav a:hover { color: var(--fg); }
@@ -81,7 +81,7 @@ p, li, dd, figcaption { text-wrap: pretty; }
 .title { position: absolute; z-index: 1; inset: auto 24px 5.5vh; text-align: center; }
 .title img { width: min(860px, 56vw, 96vh); margin-inline: auto; }
 .title p { margin-top: 26px; color: var(--fg); font: 700 clamp(24px, 2.7vw, 38px)/1.2 "Barlow", "Noto", sans-serif; }
-:lang(ja) .title p, :lang(ko) .title p, :lang(zh-Hans) .title p { font: 800 clamp(18px, 1.9vw, 28px)/1.5 "Noto", sans-serif; }
+:lang(ja) .title p, :lang(ko) .title p, :lang(zh) .title p { font: 800 clamp(18px, 1.9vw, 28px)/1.5 "Noto", sans-serif; }
 .title p span { display: inline-block; }
 .title p span + span { color: var(--gold); }
 
@@ -90,11 +90,11 @@ p, li, dd, figcaption { text-wrap: pretty; }
 .bar { position: sticky; top: 0; z-index: 5; display: flex; height: var(--bar); background: linear-gradient(#0d1526, #070b14); border-bottom: 1px solid #ffffff52; }
 .bar nav { flex: 1; min-width: 0; display: flex; overflow-x: auto; scrollbar-width: none; padding-left: max(8px, 1.4vw); }
 .bar nav a { flex: none; display: grid; place-items: center; padding: 4px 15px 0; border-bottom: 4px solid transparent; color: var(--fg); font: 600 20px/1 "Barlow", "Noto", sans-serif; text-transform: uppercase; text-decoration: none; }
-:lang(ja) .bar nav a, :lang(ko) .bar nav a, :lang(zh-Hans) .bar nav a { font: 700 14px/1 "Noto", sans-serif; }
+:lang(ja) .bar nav a, :lang(ko) .bar nav a, :lang(zh) .bar nav a { font: 700 14px/1 "Noto", sans-serif; }
 .bar nav a:hover { color: var(--blue); }
 .bar nav a.here { background: linear-gradient(#4c9bff00, #4c9bff73); border-color: var(--blue); }
 .bar .all { flex: none; display: grid; place-items: center; padding: 0 32px 0 56px; background: var(--blue); clip-path: polygon(24px 0, 100% 0, 100% 100%, 0 100%); color: var(--ink); font: 700 26px/1 "Barlow", "Noto", sans-serif; text-transform: uppercase; text-decoration: none; transition: background .15s; }
-:lang(ja) .bar .all, :lang(ko) .bar .all, :lang(zh-Hans) .bar .all { font: 800 17px/1 "Noto", sans-serif; }
+:lang(ja) .bar .all, :lang(ko) .bar .all, :lang(zh) .bar .all { font: 800 17px/1 "Noto", sans-serif; }
 .bar .all:hover { background: var(--fg); }
 .bar .all span::after { content: "›››"; margin-left: .5em; opacity: .5; letter-spacing: .05em; }
 
@@ -107,7 +107,7 @@ main > section { padding: clamp(56px, 7vw, 104px) var(--side) 0; }
 .asks { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--gap) 40px; padding-block: 48px !important; background: linear-gradient(#0d1424e6, #0a101dcc); border-bottom: 1px solid var(--edge); }
 .asks > div > * + * { margin-top: 14px; }
 .asks h2 { display: inline-block; padding: 7px 26px 7px 14px; background: var(--blue); clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 100%, 0 100%); color: var(--ink); font: 700 20px/1.2 "Barlow", "Noto", sans-serif; -webkit-text-stroke: 0; }
-:lang(ja) .asks h2, :lang(ko) .asks h2, :lang(zh-Hans) .asks h2 { font: 800 15px/1.5 "Noto", sans-serif; }
+:lang(ja) .asks h2, :lang(ko) .asks h2, :lang(zh) .asks h2 { font: 800 15px/1.5 "Noto", sans-serif; }
 
 .frame { display: block; overflow: hidden; background: var(--panel); outline: 2px solid transparent; transition: outline-color .15s; }
 .frame:hover { outline-color: var(--blue); }
@@ -126,7 +126,7 @@ figcaption { margin-top: 10px; }
 .split { display: grid; grid-template-columns: 456px minmax(0, 1fr); gap: 72px 80px; align-items: start; }
 .split aside { margin-top: 56px; padding: 30px 34px 34px; background: var(--panel); border-top: 4px solid var(--blue); font-size: 16px; }
 .split aside h3 { font-size: 40px; text-transform: uppercase; }
-:lang(ja) .split aside h3, :lang(ko) .split aside h3, :lang(zh-Hans) .split aside h3 { font-size: 28px; }
+:lang(ja) .split aside h3, :lang(ko) .split aside h3, :lang(zh) .split aside h3 { font-size: 28px; }
 dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); margin-bottom: 28px; font-size: 16px; line-height: 1.6; }
 dt, dd { padding-block: 9px; border-top: 1px solid var(--edge); }
 dt { padding-right: 24px; color: var(--dim); }

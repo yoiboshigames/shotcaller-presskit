@@ -4,7 +4,7 @@ Title: Shotcaller: MOBA Manager
 Genre: Esports management sim
 Platform: PC (Windows)
 Players: Single-player
-Languages: English, Japanese, Korean, Simplified Chinese
+Languages: English, Japanese, Korean, Simplified Chinese, Traditional Chinese
 Release: Early Access on Steam, date to be announced
 Price: To be announced
 Developer: Yoiboshi Games (solo developer)
